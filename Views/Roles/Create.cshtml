@@ -1,0 +1,16 @@
+﻿@model AppRole
+
+<h2>Yeni Rol Ata</h2>
+<hr />
+
+<div asp-validation-summary="All" class="text-danger"></div>
+<form asp-action="Create" method="post">
+   
+    <div class="mb-3">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    
+    
+    <button type="submit" class="btn btn-primary">Kaydet</button>
+</form>
